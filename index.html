@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafíčko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>☕ Kafíčko</h1>
+            <span id="network-status" class="status online">Online</span>
+        </header>
+
+        <main>
+            <section class="user-selection">
+                <label for="user-select">Kdo pije?</label>
+                <select id="user-select">
+                    <option value="">Načítám uživatele...</option>
+                </select>
+            </section>
+
+            <section class="drinks-list" id="drinks-list">
+            </section>
+
+            <button id="save-btn" class="primary-btn">Odeslat útratu</button>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
